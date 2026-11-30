@@ -1,0 +1,152 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #e8f0e3;
+  color: #2f3e2a;
+  padding: 1.5rem;
+  line-height: 1.5;
+}
+
+header {
+  background-color: #c5d5b5;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  position: relative;
+}
+
+#btnMenu {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #2f3e2a;
+  padding: 0.25rem 0.5rem;
+}
+
+#navPrincipal {
+  display: flex;
+  gap: 1.25rem;
+}
+
+#navPrincipal a {
+  color: #2f3e2a;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+#navPrincipal a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  #btnMenu {
+    display: block;
+  }
+
+  #navPrincipal {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background-color: #c5d5b5;
+    padding: 1rem 1.5rem;
+    border-radius: 0 0 8px 8px;
+    gap: 0.75rem;
+  }
+
+  #navPrincipal.abierto {
+    display: flex;
+  }
+}
+
+h1 {
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+#textoHover {
+  background-color: #d4e0c8;
+  padding: 0.75rem 1rem;
+  border-radius: 6px;
+  margin-bottom: 1rem;
+  display: inline-block;
+}
+
+.resaltado {
+  background-color: #6b8f5e;
+  color: #fff;
+}
+
+button#btnAccion {
+  background-color: #8fa87a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+button#btnAccion:hover {
+  background-color: #7a9468;
+}
+
+.faq {
+  margin-top: 1rem;
+}
+
+.faq h2 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+details {
+  background-color: #d4e0c8;
+  border: 1px solid #a8b89a;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+  padding: 0.5rem 1rem;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.4rem 0;
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary::before {
+  content: "▶ ";
+  font-size: 0.75em;
+}
+
+details[open] summary::before {
+  content: "▼ ";
+}
+
+summary:hover {
+  color: #4a6b3a;
+}
+
+details p {
+  margin-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
