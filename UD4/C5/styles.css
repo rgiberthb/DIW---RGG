@@ -1,0 +1,68 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, sans-serif;
+  background-color: #e8f0e3;
+  color: #2f3e2a;
+  padding: 1.5rem;
+  line-height: 1.5;
+}
+
+header {
+  background-color: #c5d5b5;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.carrusel {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.carrusel h2 {
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.galeria {
+  margin-bottom: 1rem;
+}
+
+.galeria img {
+  width: 100%;
+  max-width: 600px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.controlesCarrusel {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.controlesCarrusel button {
+  background-color: #8fa87a;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+}
+
+.controlesCarrusel button:hover {
+  background-color: #7a9468;
+}
