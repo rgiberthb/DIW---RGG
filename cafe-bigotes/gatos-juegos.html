@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gatos y juegos — Café Bigotes</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/estructura.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <a class="logo" href="index.html">
+      <span class="material-symbols-outlined">local_cafe</span>
+      Café Bigotes
+    </a>
+    <nav class="menu">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="reservas.html">Reservas</a></li>
+        <li><a class="activo" href="gatos-juegos.html">Gatos y juegos</a></li>
+      </ul>
+    </nav>
+    <button class="boton identificarse" type="button">Identificarse</button>
+  </header>
+
+  <main>
+
+    <section class="gatos">
+      <h2>Gatos en adopción</h2>
+
+      <div class="catalogo">
+        <article class="tarjeta">
+          <figure class="foto">
+            <img src="img/miso-800.jpg" srcset="img/miso-400.jpg 400w, img/miso-800.jpg 800w" sizes="(max-width: 600px) 100vw, 280px" alt="Gato gris Miso">
+          </figure>
+          <h3>Miso</h3>
+          <p>Tranquilo, curioso y perfecto para tardes de lectura.</p>
+          <button class="boton principal btn-info-gato" type="button" data-gato="Miso">Más información</button>
+        </article>
+
+        <article class="tarjeta">
+          <figure class="foto">
+            <img src="img/canela-800.jpg" srcset="img/canela-400.jpg 400w, img/canela-800.jpg 800w" sizes="(max-width: 600px) 100vw, 280px" alt="Gato naranja Canela">
+          </figure>
+          <h3>Canela</h3>
+          <p>Juguetona y cariñosa, siempre atenta a las partidas.</p>
+          <button class="boton principal btn-info-gato" type="button" data-gato="Canela">Más información</button>
+        </article>
+
+        <article class="tarjeta">
+          <figure class="foto">
+            <img src="img/tofu-800.jpg" srcset="img/tofu-400.jpg 400w, img/tofu-800.jpg 800w" sizes="(max-width: 600px) 100vw, 280px" alt="Gato blanco Tofu">
+          </figure>
+          <h3>Tofu</h3>
+          <p>Dulce y sociable, ideal para hogares con calma.</p>
+          <button class="boton principal btn-info-gato" type="button" data-gato="Tofu">Más información</button>
+        </article>
+
+        <article class="tarjeta">
+          <figure class="foto">
+            <img src="img/nube-800.jpg" alt="Gatito blanco y negro Nube">
+          </figure>
+          <h3>Nube</h3>
+          <p>Gatito atigrado muy despierto y juguetón.</p>
+          <button class="boton principal btn-info-gato" type="button" data-gato="Nube">Más información</button>
+        </article>
+
+        <article class="tarjeta">
+          <figure class="foto">
+            <img src="img/pelusa-800.jpg" alt="Gato naranja con correa Pelusa">
+          </figure>
+          <h3>Pelusa</h3>
+          <p>Observador y afectuoso, le encanta acompañar.</p>
+          <button class="boton principal btn-info-gato" type="button" data-gato="Pelusa">Más información</button>
+        </article>
+
+        <article class="tarjeta">
+          <figure class="foto">
+            <img src="img/lila-800.jpg" alt="Gata de pelaje suave Lila">
+          </figure>
+          <h3>Lila</h3>
+          <p>Tierna y relajada, ideal para ratos tranquilos.</p>
+          <button class="boton principal btn-info-gato" type="button" data-gato="Lila">Más información</button>
+        </article>
+
+        <article class="tarjeta">
+          <figure class="foto">
+            <img src="img/miel-800.jpg" alt="Gatito juguetón entre flores Miel">
+          </figure>
+          <h3>Miel</h3>
+          <p>Alegre y juguetón, lleno de energía para curiosear.</p>
+          <button class="boton principal btn-info-gato" type="button" data-gato="Miel">Más información</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="juegos">
+      <h2>Categorías de juegos de mesa</h2>
+      <a class="categoria" href="gatos-juegos.html">
+        <span class="material-symbols-outlined" aria-hidden="true">chess</span>
+        Estrategia
+      </a>
+      <a class="categoria" href="gatos-juegos.html">
+        <span class="material-symbols-outlined" aria-hidden="true">playing_cards</span>
+        Cartas
+      </a>
+      <a class="categoria" href="gatos-juegos.html">
+        <span class="material-symbols-outlined" aria-hidden="true">handshake</span>
+        Cooperativos
+      </a>
+      <a class="categoria" href="gatos-juegos.html">
+        <span class="material-symbols-outlined" aria-hidden="true">casino</span>
+        Familiares
+      </a>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <section>
+      <h2>Dirección y mapa</h2>
+      <address>Calle de los Bigotes, 12<br>28000 Madrid</address>
+    </section>
+    <section>
+      <h2>Horarios y precios</h2>
+      <p>Lunes a viernes: 10:00 a 21:00<br>Fines de semana: 11:00 a 22:00</p>
+    </section>
+    <section>
+      <h2>Redes y contacto</h2>
+      <p><a href="mailto:hola@cafebigotes.com">hola@cafebigotes.com</a></p>
+      <p><a href="#">Instagram</a> y <a href="#">TikTok</a></p>
+      <p><a href="creditos_de_recursos.md">Créditos y licencias</a></p>
+      <a class="sello-w3c" href="https://validator.w3.org/" target="_blank" rel="noopener">HTML validado W3C</a>
+    </section>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script>
+    document.querySelectorAll(".btn-info-gato").forEach(function (boton) {
+      boton.addEventListener("click", function () {
+        const nombreGato = boton.getAttribute("data-gato");
+        const asunto = encodeURIComponent("Adopción: " + nombreGato);
+
+        Swal.fire({
+          icon: "info",
+          title: "🐾 Información sobre " + nombreGato,
+          html: "Mándanos un correo a <strong>hola@cafebigotes.com</strong> indicando el nombre del gatito que te interesa (<strong>" + nombreGato + "</strong>).",
+          confirmButtonColor: "#526531",
+          footer: '<a href="mailto:hola@cafebigotes.com?subject=' + asunto + '">Enviar correo sobre ' + nombreGato + "</a>"
+        });
+      });
+    });
+
+    document.querySelectorAll(".identificarse").forEach(function (boton) {
+      boton.addEventListener("click", function () {
+        Swal.fire({
+          icon: "error",
+          title: "Función por implementar",
+          text: "El inicio de sesión aún está por implementar.",
+          confirmButtonColor: "#526531"
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

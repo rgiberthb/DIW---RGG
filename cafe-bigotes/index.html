@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Café Bigotes</title>
+  <link rel="stylesheet" href="css/estilo.css">
+  <link rel="stylesheet" href="css/estructura.css">
+  <link rel="stylesheet" href="css/componentes.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <a class="logo" href="index.html">
+      <span class="material-symbols-outlined">local_cafe</span>
+      Café Bigotes
+    </a>
+    <nav class="menu">
+      <ul>
+        <li><a class="activo" href="index.html">Inicio</a></li>
+        <li><a href="reservas.html">Reservas</a></li>
+        <li><a href="gatos-juegos.html">Gatos y juegos</a></li>
+      </ul>
+    </nav>
+    <button class="boton identificarse" type="button">Identificarse</button>
+  </header>
+
+  <main>
+
+    <section class="portada">
+      <article class="portada-texto">
+        <h1>Juega entre gatos</h1>
+        <p>Cafetería con gatos y juegos de mesa. Café, infusiones y repostería para estudiar, jugar o relajarte.</p>
+        <p>
+          <a class="boton principal" href="reservas.html">Reservar mesa</a>
+          <a class="boton secundario" href="gatos-juegos.html">Adoptar</a>
+        </p>
+      </article>
+      <figure class="foto portada-foto">
+        <img src="img/misskalem-cat-13811.gif"
+             srcset="img/portada-400.gif 400w, img/misskalem-cat-13811.gif 569w"
+             sizes="(max-width: 800px) 175px, 230px"
+             alt="Gato negro asomándose con grandes ojos">
+      </figure>
+    </section>
+
+    <section class="pasos">
+      <h2>Reserva tu mesa en 3 pasos</h2>
+      <p class="botones-seccion">
+        <button class="boton secundario btn-repetir-reserva" type="button">Repetir última reserva (1 clic)</button>
+        <a class="boton principal" href="reservas.html">Ir a Reservas</a>
+      </p>
+      <article class="tarjeta">
+        <span class="icono-tarjeta" aria-hidden="true">
+          <span class="material-symbols-outlined">calendar_month</span>
+        </span>
+        <h3>1. Elige día, hora y personas</h3>
+        <p>Se hace en la página Reservas.</p>
+      </article>
+      <article class="tarjeta">
+        <span class="icono-tarjeta" aria-hidden="true">
+          <span class="material-symbols-outlined">table_restaurant</span>
+        </span>
+        <h3>2. Elige tu mesa en el mapa</h3>
+        <p>Se hace en la página Reservas.</p>
+      </article>
+      <article class="tarjeta">
+        <span class="icono-tarjeta" aria-hidden="true">
+          <span class="material-symbols-outlined">pets</span>
+        </span>
+        <h3>3. Confirma tu reserva</h3>
+        <p>Se hace en la página Reservas.</p>
+      </article>
+    </section>
+
+    <section class="gatos">
+      <h2>Nuestros huéspedes</h2>
+      <a class="ver-todos" href="gatos-juegos.html">Ver todos</a>
+      <article class="tarjeta">
+        <figure class="foto">
+          <img src="img/miso-800.jpg" srcset="img/miso-400.jpg 400w, img/miso-800.jpg 800w" sizes="(max-width: 600px) 100vw, 300px" alt="Gato gris Miso">
+        </figure>
+        <h3>Miso</h3>
+      </article>
+      <article class="tarjeta">
+        <figure class="foto">
+          <img src="img/canela-800.jpg" srcset="img/canela-400.jpg 400w, img/canela-800.jpg 800w" sizes="(max-width: 600px) 100vw, 300px" alt="Gato naranja Canela">
+        </figure>
+        <h3>Canela</h3>
+      </article>
+      <article class="tarjeta">
+        <figure class="foto">
+          <img src="img/tofu-800.jpg" srcset="img/tofu-400.jpg 400w, img/tofu-800.jpg 800w" sizes="(max-width: 600px) 100vw, 300px" alt="Gato blanco Tofu">
+        </figure>
+        <h3>Tofu</h3>
+      </article>
+    </section>
+
+    <section class="juegos">
+      <h2>Juegos de mesa</h2>
+      <a class="categoria" href="gatos-juegos.html">
+        <span class="material-symbols-outlined" aria-hidden="true">chess</span>
+        Estrategia
+      </a>
+      <a class="categoria" href="gatos-juegos.html">
+        <span class="material-symbols-outlined" aria-hidden="true">playing_cards</span>
+        Cartas
+      </a>
+      <a class="categoria" href="gatos-juegos.html">
+        <span class="material-symbols-outlined" aria-hidden="true">handshake</span>
+        Cooperativos
+      </a>
+      <a class="categoria" href="gatos-juegos.html">
+        <span class="material-symbols-outlined" aria-hidden="true">casino</span>
+        Familiares
+      </a>
+    </section>
+
+    <section class="video-seccion">
+      <h2>Ambiente del café</h2>
+      <div class="galeria-videos">
+        <article class="tarjeta tarjeta-video">
+          <figure class="foto marco-video">
+            <video controls playsinline>
+              <source src="media/ambiente-juegos.webm" type="video/webm">
+              <source src="media/ambiente-juegos.mp4" type="video/mp4">
+              Tu navegador no soporta vídeo HTML5.
+            </video>
+          </figure>
+          <h3>Tarde de juegos</h3>
+          <p>Partidas en grupo con buena compañía.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <section>
+      <h2>Dirección y mapa</h2>
+      <address>Calle de los Bigotes, 12<br>28000 Madrid</address>
+    </section>
+    <section>
+      <h2>Horarios y precios</h2>
+      <p>Lunes a viernes: 10:00 a 21:00<br>Fines de semana: 11:00 a 22:00</p>
+    </section>
+    <section>
+      <h2>Redes y contacto</h2>
+      <p><a href="mailto:hola@cafebigotes.com">hola@cafebigotes.com</a></p>
+      <p><a href="#">Instagram</a> y <a href="#">TikTok</a></p>
+      <p><a href="creditos_de_recursos.md">Créditos y licencias</a></p>
+      <a class="sello-w3c" href="https://validator.w3.org/" target="_blank" rel="noopener">HTML validado W3C</a>
+    </section>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script>
+    document.querySelectorAll(".identificarse").forEach(function (boton) {
+      boton.addEventListener("click", function () {
+        Swal.fire({
+          icon: "error",
+          title: "Función por implementar",
+          text: "El inicio de sesión aún está por implementar.",
+          confirmButtonColor: "#526531"
+        });
+      });
+    });
+
+    document.querySelectorAll(".btn-repetir-reserva").forEach(function (boton) {
+      boton.addEventListener("click", function () {
+        Swal.fire({
+          icon: "error",
+          title: "Función por implementar",
+          text: "Repetir la última reserva aún está por implementar.",
+          confirmButtonColor: "#526531",
+          footer: '<a href="reservas.html">Ir a Reservas</a>'
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
