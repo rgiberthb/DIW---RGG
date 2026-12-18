@@ -257,7 +257,7 @@ a.categoria:hover {
   grid-row: 2 / 6;
 }
 
-.juegos:has(.tarjeta-video) a.categoria {
+.juegos-inicio a.categoria {
   grid-column: 1 / 7;
   justify-content: flex-start;
   padding: 16px 24px;

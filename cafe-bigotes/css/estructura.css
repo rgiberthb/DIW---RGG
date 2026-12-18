@@ -221,7 +221,7 @@ main .gatos h2 {
     grid-row: auto;
   }
 
-  .juegos:has(.tarjeta-video) a.categoria {
+  .juegos-inicio a.categoria {
     grid-column: span 6;
   }
 
