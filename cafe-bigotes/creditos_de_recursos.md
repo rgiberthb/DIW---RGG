@@ -4,10 +4,10 @@
 
 Todas las fotografías se usan bajo licencias libres (Pixabay / Pexels). Versiones optimizadas y redimensionadas para la web.
 
-- **Portada (gato negro)**  
-  - Archivos: `img/misskalem-cat-13811.gif`, `img/portada-400.gif`  
-  - Origen: Pixabay (misskalem)  
-  - Licencia: Contenido de Pixabay
+- **Fondo de la portada (gatito naranja durmiendo junto a flores amarillas)**  
+  - Archivo: `img/portada-fondo.jpg`  
+  - Origen: Pexels – sleeping-ginger-kitten-beside-yellow-flowers-41158652  
+  - Licencia: Licencia de Pexels
 
 - **Miso (gato gris)**  
   - Archivos: `img/miso-400.jpg`, `img/miso-800.jpg`  
@@ -46,9 +46,10 @@ Todas las fotografías se usan bajo licencias libres (Pixabay / Pexels). Version
 
 ## 2. Vídeo
 
-- **Ambiente / Tarde de juegos**  
-  - Archivos: `media/ambiente-juegos.mp4`, `media/ambiente-juegos.webm`  
-  - Origen: Pexels – interactive game night with friends  
+- **Gatito jugando**  
+  - Enlace: vídeo de Pexels (no está en `media/`)  
+  - Portada del vídeo: `img/video-portada.jpg` (miniatura del mismo vídeo)  
+  - Origen: Pexels – playful-kitten-with-toy-in-cozy-indoor-setting-35168498  
   - Licencia: Licencia de Pexels
 
 ## 3. Iconos, fuentes y librerías

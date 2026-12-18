@@ -83,24 +83,20 @@ main section h2,
 }
 
 .portada {
-  background-color: var(--kiwi);
+  min-height: 560px;
   align-items: center;
-  align-content: center;
-  height: 230px;
-  min-height: 230px;
-  padding: 0 0 0 30px;
+  background-image: linear-gradient(
+      rgba(48, 64, 28, 0.72),
+      rgba(48, 64, 28, 0.72)
+    ),
+    url("../img/portada-fondo.jpg");
+  background-size: cover;
+  background-position: center 75%;
+  color: var(--blanco);
 }
 
 .portada-texto {
-  grid-column: 1 / 7;
-  align-self: center;
-}
-
-.portada-foto {
-  grid-column: 7 / 13;
-  align-self: center;
-  height: 230px;
-  min-height: 0;
+  grid-column: 1 / 8;
 }
 
 .pasos article,
@@ -108,7 +104,22 @@ main section h2,
   grid-column: span 4;
 }
 
+.gatos {
+  background-color: var(--kiwi);
+}
+
+main .gatos h2 {
+  grid-column: 1 / 10;
+}
+
+.gatos .ver-todos {
+  grid-column: 10 / -1;
+  justify-self: end;
+  align-self: center;
+}
+
 .pasos .botones-seccion {
+  order: 1;
   display: flex;
   justify-content: flex-end;
   gap: 12px;
@@ -157,8 +168,8 @@ main section h2,
 .catalogo {
   grid-column: 1 / -1;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
 }
 
 .catalogo article.tarjeta {
@@ -187,42 +198,30 @@ main section h2,
     flex-wrap: wrap;
   }
 
-  .portada {
-    height: auto;
-    min-height: 175px;
-    padding: 12px 0 12px 20px;
-  }
-
-  .portada-texto {
-    grid-column: 1 / 8;
-    align-self: center;
-  }
-
-  .portada-foto {
-    grid-column: 8 / 13;
-    align-self: center;
-    height: 175px;
-    min-height: 0;
-  }
-
+  .portada-texto,
   .pasos article,
   .gatos article,
   .pie section,
   .contenedor-form,
-  .mapa-mesas {
+  .mapa-mesas,
+  .catalogo {
     grid-column: 1 / -1;
   }
 
   .catalogo {
-    grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
-    gap: 12px;
-  }
-
-  .catalogo article.tarjeta {
-    grid-column: auto;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
   }
 
   .juegos a.categoria {
+    grid-column: span 6;
+  }
+
+  .juegos .tarjeta-video {
+    grid-column: 1 / -1;
+    grid-row: auto;
+  }
+
+  .juegos:has(.tarjeta-video) a.categoria {
     grid-column: span 6;
   }
 
